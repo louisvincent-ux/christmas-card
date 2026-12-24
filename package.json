@@ -1,0 +1,23 @@
+{
+  "name": "starlight-xmas-card",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "纯前端 3D 粒子圣诞树贺卡网页（支持小朋友发给老师 & 老师群发/批量发给家长）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lz-string": "^1.5.0",
+    "qrcode": "^1.5.4",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "@types/three": "^0.174.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.1"
+  }
+}
